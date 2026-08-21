@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "author": "Tran Minh Truong",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-breadboard", "id": "bb1", "top": 179.4, "left": 214, "attrs": {} },
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 528.6, "left": 220.2, "attrs": {} },
+    {
+      "type": "wokwi-rgb-led",
+      "id": "rgb1",
+      "top": -15.2,
+      "left": 452.3,
+      "attrs": { "common": "cathode" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_red",
+      "top": 281.8,
+      "left": 411.95,
+      "rotate": 270,
+      "attrs": { "value": "220" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_green",
+      "top": 281.8,
+      "left": 459.95,
+      "rotate": 270,
+      "attrs": { "value": "220" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_blue",
+      "top": 281.8,
+      "left": 498.35,
+      "rotate": 270,
+      "attrs": { "value": "220" }
+    }
+  ],
+  "connections": [
+    [ "r_red:1", "bb1:22b.h", "", [ "$bb" ] ],
+    [ "r_red:2", "bb1:22t.d", "", [ "$bb" ] ],
+    [ "uno:GND.1", "bb1:tn.1", "black", [ "v-86.4", "h-134.1", "v-249.5" ] ],
+    [ "rgb1:COM", "bb1:tn.20", "black", [ "v0" ] ],
+    [ "uno:11", "bb1:22b.j", "orange", [ "v-57.6", "h77.4" ] ],
+    [ "rgb1:B", "bb1:31t.a", "blue", [ "v0", "h68.8" ] ],
+    [ "r_blue:1", "bb1:31b.h", "", [ "$bb" ] ],
+    [ "r_blue:2", "bb1:31t.d", "", [ "$bb" ] ],
+    [ "uno:9", "bb1:31b.j", "blue", [ "v-38.4", "h144.8" ] ],
+    [ "uno:10", "bb1:27b.i", "green", [ "v-48", "h115.9" ] ],
+    [ "r_green:1", "bb1:27b.h", "", [ "$bb" ] ],
+    [ "r_green:2", "bb1:27t.d", "", [ "$bb" ] ],
+    [ "rgb1:G", "bb1:27t.a", "green", [ "h1.3", "v201.6" ] ],
+    [ "rgb1:R", "bb1:22t.a", "gold", [ "v0", "h-28.8" ] ]
+  ],
+  "dependencies": {}
+}
